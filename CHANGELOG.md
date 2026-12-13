@@ -2,6 +2,11 @@
 
 All notable changes to TchicX's Better Foliage. This project uses [semantic versioning](https://semver.org/).
 
+## [6.2.1] – 2026-12-13
+
+### Changed
+- Updated for Minecraft 26.1 – 26.4 (pack format 84–104). 26.4 adds no new plants or leaves.
+
 ## [6.2.0] – 2026-10-04
 
 ### Added

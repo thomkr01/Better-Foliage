@@ -4,9 +4,9 @@
 
 **Varied plant life for Minecraft Java Edition**
 
-![Version](https://img.shields.io/badge/version-6.2.0-brightgreen)
-![Minecraft](https://img.shields.io/badge/Minecraft-26.1%20%E2%80%93%2026.3-blue)
-![Pack format](https://img.shields.io/badge/pack%20format-84%E2%80%9397.1-lightgrey)
+![Version](https://img.shields.io/badge/version-6.2.1-brightgreen)
+![Minecraft](https://img.shields.io/badge/Minecraft-26.1%20%E2%80%93%2026.4-blue)
+![Pack format](https://img.shields.io/badge/pack%20format-84%E2%80%93104-lightgrey)
 
 </div>
 
