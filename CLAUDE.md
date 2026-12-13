@@ -6,8 +6,8 @@ Minecraft Java resource pack by TchicX: random plant variants, bushy leaves. Pla
 
 ## Current state
 
-- Version: **6.2.0** (in `pack.mcmeta` description, README badge, `CHANGELOG.md`)
-- Minecraft 26.1 – 26.3, pack format `min_format` 84, `max_format` 97.1
+- Version: **6.2.1** (in `pack.mcmeta` description, README badge, `CHANGELOG.md`)
+- Minecraft 26.1 – 26.4, pack format `min_format` 84, `max_format` 104 (26.4 release: format 104.0, out 2026-12-08)
 - Poplar leaves only exist from 26.3
 
 ## Layout
@@ -50,7 +50,7 @@ Minecraft Java resource pack by TchicX: random plant variants, bushy leaves. Pla
 ## Verifying
 
 - Compare textures by **pixels**, not bytes: re-saved PNGs differ in bytes but not pixels. This mistake once made vanilla textures look "new".
-- For no-visual-change work, resolve every blockstate → model → parent → texture pixels (with same-pack `.mcmeta`) against vanilla 26.1, 26.2 and 26.3 before and after. Vanilla assets: `git clone --depth 1 --filter=blob:none --sparse -b <version> https://github.com/InventivetalentDev/minecraft-assets`.
+- For no-visual-change work, resolve every blockstate → model → parent → texture pixels (with same-pack `.mcmeta`) against vanilla 26.1, 26.2, 26.3 and 26.4 before and after. Vanilla assets: `git clone --depth 1 --filter=blob:none --sparse -b <version> https://github.com/InventivetalentDev/minecraft-assets`.
 - Validate every JSON file you touch.
 
 ## Background
