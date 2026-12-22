@@ -47,6 +47,13 @@ Minecraft Java resource pack by TchicX: random plant variants, bushy leaves. Pla
 3. Build the zip from only `pack.mcmeta`, `pack.png` and `assets`: `zip -qrX release/TchicXs_Better_Foliage_vX.Y.Z.zip pack.mcmeta pack.png assets`. `*.zip` is gitignored.
 4. Check the zip contains `assets/cullleaves/options/options.json`, push to `main`, then send TchicX the zip and paste-ready release notes. Claude can't create GitHub releases or push tags (the API refuses with 403, confirmed 2026-10-04), so TchicX publishes the release.
 
+## Reports and written work
+
+TchicX's choice (2026-12-22), from the Claude Opus 5.6 and Sonnet 5.6 prompting guides:
+
+- When you report on your work, mention every change you made and anything important that failed, that you assumed, or that you didn't read or test. Only state as fact what your tool results show. Leave out routine steps.
+- In written work such as release notes and reports, do not set yourself a word, page or item target. Keep each point tight, but never shorten the work by leaving points out: the reader uses it as the full record and will not re-read the sources, so anything omitted is lost to them. Keep any summary short and let the body run as long as the material needs. The README and `CHANGELOG.md` keep their own "short" rules above.
+
 ## Verifying
 
 - Compare textures by **pixels**, not bytes: re-saved PNGs differ in bytes but not pixels. This mistake once made vanilla textures look "new".
