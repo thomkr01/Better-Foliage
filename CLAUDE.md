@@ -17,6 +17,7 @@ Minecraft Java resource pack by TchicX: random plant variants, bushy leaves. Pla
 - `assets/minecraft/optifine/`: Continuity-format files (sugar cane connected textures, `emissive.properties` for glow lichen `_e` textures)
 - `assets/cullleaves/options/options.json`: settings read by the Cull Leaves mod (see Background). Not a model or blockstate, so no credit label.
 - `README.md`, `CHANGELOG.md` (not included in the release zip)
+- `.github/workflows/graphify.yml`: Graphify workflow. Runs on pull requests that change non-`.md` files, or by hand. Builds a code-only graph of the repo (tree-sitter, no LLM, no API key) and uploads `graph.html`, `GRAPH_REPORT.md` and `graph.json` as the `graphify-out` artifact (kept 14 days). Not included in the release zip.
 
 ## Rules
 
